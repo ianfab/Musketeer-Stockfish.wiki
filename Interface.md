@@ -20,6 +20,7 @@ The position and move format has the following changes and extensions compared t
 ### FEN format
 The starting position has the same FEN string as in standard chess. Selected and placed pieces are specified in square brackets after the board representation, e.g., for `position startpos moves C H C@a0 C@b9` the FEN is `rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR[CaH?cbh?] w KQkq - 0 1`. The formats for a selected, placed, or already gated piece are:
 - `H?` means that the piece type hawk was selected, but not placed yet by white
-- `ca` means a black cannon is on the a-file, i.e., a9. The rank can optionally be specified, e.g., `ca9`.
+- `ca` means a black cannon was placed on the a-file, i.e., a9. The rank can optionally be specified, e.g., `ca9`.
 - `l-` means that a black leopard was already gated. This information is required for the engine to know the possible pawn promotion options.
+
 The pieces in brackets can optionally be separated by a slash, e.g., `rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR[Ca/H?/cb/h?] w KQkq - 0 1`.
