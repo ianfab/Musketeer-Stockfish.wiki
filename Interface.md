@@ -4,7 +4,7 @@ The position and move format has the following changes and extensions compared t
 * Cannon = C
 * Leopard = L
 * Archbishop = A
-* Chancellor = O
+* Chancellor = M
 * Spider = S
 * Dragon = D
 * Unicorn = U
